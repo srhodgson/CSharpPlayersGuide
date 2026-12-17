@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="ConsolasAndTelim/ConsolasAndTelim.csproj" />
   <Project Path="HelloWorld/HelloWorld.csproj" />
   <Project Path="MakingsOfAProgrammer/MakingsOfAProgrammer.csproj" />
 </Solution>
